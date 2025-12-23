@@ -1,0 +1,17 @@
+﻿<button class="btn btn-info" @onclick="Toggle">
+    Show / Hide Profile
+</button>
+
+@if (showProfile)
+{
+    <p>This is the student profile information.</p>
+}
+
+@code {
+    bool showProfile = false;
+
+    void Toggle()
+    {
+        showProfile = !showProfile;
+    }
+}

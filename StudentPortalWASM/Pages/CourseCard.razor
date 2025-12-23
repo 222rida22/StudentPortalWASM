@@ -1,0 +1,11 @@
+﻿<div class="card p-3 m-2">
+    <h4>@CourseName</h4>
+    <p>Course Code: @CourseCode</p>
+    <p>Credit Hours: @CreditHours</p>
+</div>
+
+@code {
+    [Parameter] public string CourseName { get; set; }
+    [Parameter] public string CourseCode { get; set; }
+    [Parameter] public int CreditHours { get; set; }
+}

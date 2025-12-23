@@ -1,0 +1,11 @@
+﻿<p>Attendance Count: @count</p>
+
+<button class="btn btn-primary" @onclick="Present">Present</button>
+<button class="btn btn-danger" @onclick="Absent">Absent</button>
+
+@code {
+    int count = 0;
+
+    void Present() => count++;
+    void Absent() => count--;
+}
